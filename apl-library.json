@@ -1,18 +1,19 @@
 {
-  "name": "accelerate",
-  "version": "1.0.0",
-  "title": "مكتبة accelerate للغة APL",
-  "description": "تشغيل نماذج PyTorch على أي عتاد. كلمات عربية للغة APL تلف حزمة accelerate.",
-  "entry": "accelerate_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "accelerate"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "accelerate"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-accelerate"
+ "name": "accelerate",
+ "version": "1.0.0",
+ "title": "مكتبة accelerate للغة APL",
+ "description": "تشغيل نماذج PyTorch على أي عتاد. كلمات عربية للغة APL تلف حزمة accelerate.",
+ "entry": "accelerate_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "accelerate"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "accelerate"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-accelerate",
+ "package": "accelerate"
 }
