@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة accelerate للغة APL
 
 تشغيل نماذج PyTorch على أي عتاد. كلمات عربية للغة APL تلف حزمة Python الحقيقية `accelerate`.
